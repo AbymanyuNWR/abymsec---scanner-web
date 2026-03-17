@@ -1,0 +1,56 @@
+{
+    "protocol": "INFILTRATING",
+    "timestamp": "20260317_154209",
+    "results": [
+        {
+            "severity": "INFO",
+            "description": "Hidden Directory Found",
+            "evidence": "https://univharkat.siakadcloud.com/gate/login/.env"
+        },
+        {
+            "severity": "INFO",
+            "description": "Hidden Directory Found",
+            "evidence": "https://univharkat.siakadcloud.com/gate/login/config.php"
+        },
+        {
+            "severity": "INFO",
+            "description": "Hidden Directory Found",
+            "evidence": "https://univharkat.siakadcloud.com/gate/login/wp-config.php"
+        },
+        {
+            "severity": "INFO",
+            "description": "Hidden Directory Found",
+            "evidence": "https://univharkat.siakadcloud.com/gate/login/composer.json"
+        },
+        {
+            "severity": "INFO",
+            "description": "Hidden Directory Found",
+            "evidence": "https://univharkat.siakadcloud.com/gate/login/package.json"
+        },
+        {
+            "severity": "INFO",
+            "description": "Hidden Directory Found",
+            "evidence": "https://univharkat.siakadcloud.com/gate/login/.htaccess"
+        },
+        {
+            "severity": "INFO",
+            "description": "Hidden Directory Found",
+            "evidence": "https://univharkat.siakadcloud.com/gate/login/wp-login.php"
+        },
+        {
+            "severity": "INFO",
+            "description": "Hidden Directory Found",
+            "evidence": "https://univharkat.siakadcloud.com/gate/login/.env.local"
+        },
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/api/graphql",
+            "severity": "INFO",
+            "type": "API Endpoint"
+        },
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/graphql",
+            "severity": "INFO",
+            "type": "API Endpoint"
+        }
+    ]
+}

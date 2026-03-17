@@ -1,0 +1,46 @@
+{
+    "protocol": "BRUTE",
+    "timestamp": "20260317_154209",
+    "results": [
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/.env",
+            "status": 403,
+            "severity": "INFO"
+        },
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/config.php",
+            "status": 403,
+            "severity": "INFO"
+        },
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/.htaccess",
+            "status": 403,
+            "severity": "INFO"
+        },
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/wp-config.php",
+            "status": 403,
+            "severity": "INFO"
+        },
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/composer.json",
+            "status": 403,
+            "severity": "INFO"
+        },
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/wp-login.php",
+            "status": 403,
+            "severity": "INFO"
+        },
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/.env.local",
+            "status": 403,
+            "severity": "INFO"
+        },
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/package.json",
+            "status": 403,
+            "severity": "INFO"
+        }
+    ]
+}

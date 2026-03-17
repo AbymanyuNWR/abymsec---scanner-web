@@ -1,0 +1,16 @@
+{
+    "protocol": "API_DISCOVERY",
+    "timestamp": "20260317_154209",
+    "results": [
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/graphql",
+            "severity": "INFO",
+            "type": "API Endpoint"
+        },
+        {
+            "url": "https://univharkat.siakadcloud.com/gate/login/api/graphql",
+            "severity": "INFO",
+            "type": "API Endpoint"
+        }
+    ]
+}

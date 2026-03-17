@@ -1,0 +1,2 @@
+[console_scripts]
+abymsec = abymsec.commands.scanning.web:app

@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: abymsec-webscan
+Version: 5.0.0
+Summary: Zero-Error Production Grade Web Vulnerability Scanner
+Author-email: AbymSec Team <support@abymsec.com>
+Requires-Python: >=3.10
+Requires-Dist: typer>=0.13.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: pydantic>=2.10.0
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: psutil>=6.0.0
+Requires-Dist: beautifulsoup4>=4.12.0
+Requires-Dist: pyttsx3>=2.90
+Requires-Dist: colorama>=0.4.6
+Requires-Dist: tenacity>=9.0.0
